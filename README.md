@@ -10,3 +10,4 @@ Welcome to my Python learning repository! This project tracks my progress, lesso
 ## Progress Log
 | Day | Date | Topic / Project | Description |
 |---|---|---|---|
+| Day 01 | 2024-01-03 | Lesson: Hello World & Variables | Explored hello world & variables concepts and basic syntax. |
