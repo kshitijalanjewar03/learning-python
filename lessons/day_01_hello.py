@@ -3,3 +3,5 @@ print("Hello, Python!")
 name = "Kshitija"
 age = 23
 print(f"Name: {name}, Age: {age}")
+
+# Refactored for better style compliance (PEP 8)
