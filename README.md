@@ -11,3 +11,4 @@ Welcome to my Python learning repository! This project tracks my progress, lesso
 | Day | Date | Topic / Project | Description |
 |---|---|---|---|
 | Day 01 | 2024-01-03 | Lesson: Hello World & Variables | Explored hello world & variables concepts and basic syntax. |
+| Day 02 | 2024-01-08 | Lesson: Arithmetic & Logical Operators | Explored arithmetic & logical operators concepts and basic syntax. |
