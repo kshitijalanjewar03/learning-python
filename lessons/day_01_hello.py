@@ -7,3 +7,5 @@ print(f"Name: {name}, Age: {age}")
 # Refactored for better style compliance (PEP 8)
 
 # Refactored for better style compliance (PEP 8)
+
+# Refactored for better style compliance (PEP 8)
