@@ -13,3 +13,4 @@ Welcome to my Python learning repository! This project tracks my progress, lesso
 | Day 01 | 2024-01-03 | Lesson: Hello World & Variables | Explored hello world & variables concepts and basic syntax. |
 | Day 02 | 2024-01-08 | Lesson: Arithmetic & Logical Operators | Explored arithmetic & logical operators concepts and basic syntax. |
 | Day 03 | 2024-01-10 | Lesson: String Manipulations & Slicing | Explored string manipulations & slicing concepts and basic syntax. |
+| Day 04 | 2024-01-11 | Lesson: Conditionals (if-elif-else) | Explored conditionals (if-elif-else) concepts and basic syntax. |
