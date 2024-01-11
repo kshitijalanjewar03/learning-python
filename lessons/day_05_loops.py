@@ -1,0 +1,9 @@
+# Loops
+print("For loop:")
+for i in range(3):
+    print(f"i = {i}")
+print("While loop:")
+x = 3
+while x > 0:
+    print(f"x = {x}")
+    x -= 1
