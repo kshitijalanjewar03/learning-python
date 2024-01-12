@@ -15,3 +15,5 @@ Welcome to my Python learning repository! This project tracks my progress, lesso
 | Day 03 | 2024-01-10 | Lesson: String Manipulations & Slicing | Explored string manipulations & slicing concepts and basic syntax. |
 | Day 04 | 2024-01-11 | Lesson: Conditionals (if-elif-else) | Explored conditionals (if-elif-else) concepts and basic syntax. |
 | Day 05 | 2024-01-11 | Lesson: For & While Loops | Explored for & while loops concepts and basic syntax. |
+
+<!-- Last updated on 2024-01-12 -->
