@@ -18,3 +18,4 @@ Welcome to my Python learning repository! This project tracks my progress, lesso
 
 <!-- Last updated on 2024-01-12 -->
 | - | 2024-01-14 | Project: Simple Calculator CLI | Initialized CLI application. |
+| - | 2024-01-14 | Project: To-Do List Manager | Initialized CLI application. |
