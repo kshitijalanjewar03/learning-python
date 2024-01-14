@@ -17,3 +17,4 @@ Welcome to my Python learning repository! This project tracks my progress, lesso
 | Day 05 | 2024-01-11 | Lesson: For & While Loops | Explored for & while loops concepts and basic syntax. |
 
 <!-- Last updated on 2024-01-12 -->
+| - | 2024-01-14 | Project: Simple Calculator CLI | Initialized CLI application. |
