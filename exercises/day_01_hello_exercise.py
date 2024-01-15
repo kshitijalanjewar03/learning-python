@@ -1,0 +1,9 @@
+# Exercise for Lesson: Hello World & Variables
+# Try implementing custom test cases and solve the coding challenges below.
+
+def run_exercises():
+    print('Running exercises for Hello World & Variables')
+    # TODO: Add your solution here
+
+if __name__ == '__main__':
+    run_exercises()
