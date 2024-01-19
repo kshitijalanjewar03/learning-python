@@ -22,3 +22,5 @@ Welcome to my Python learning repository! This project tracks my progress, lesso
 | - | 2024-01-16 | Project: Random Password Generator | Initialized CLI application. |
 | Day 06 | 2024-01-17 | Lesson: Lists & Basic List Operations | Explored lists & basic list operations concepts and basic syntax. |
 | Day 07 | 2024-01-18 | Lesson: Tuples & Set Operations | Explored tuples & set operations concepts and basic syntax. |
+
+<!-- Last updated on 2024-01-19 -->
