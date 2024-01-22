@@ -7,3 +7,5 @@ x = 3
 while x > 0:
     print(f"x = {x}")
     x -= 1
+
+# Refactored for better style compliance (PEP 8)
