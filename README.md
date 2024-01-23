@@ -24,3 +24,4 @@ Welcome to my Python learning repository! This project tracks my progress, lesso
 | Day 07 | 2024-01-18 | Lesson: Tuples & Set Operations | Explored tuples & set operations concepts and basic syntax. |
 
 <!-- Last updated on 2024-01-19 -->
+| Day 08 | 2024-01-23 | Lesson: Dictionaries & Key-Value pairs | Explored dictionaries & key-value pairs concepts and basic syntax. |
