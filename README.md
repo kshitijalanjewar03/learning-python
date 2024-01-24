@@ -26,3 +26,4 @@ Welcome to my Python learning repository! This project tracks my progress, lesso
 <!-- Last updated on 2024-01-19 -->
 | Day 08 | 2024-01-23 | Lesson: Dictionaries & Key-Value pairs | Explored dictionaries & key-value pairs concepts and basic syntax. |
 | Day 09 | 2024-01-24 | Lesson: Defining & Calling Functions | Explored defining & calling functions concepts and basic syntax. |
+| Day 10 | 2024-01-24 | Lesson: Function Arguments (*args, **kwargs) | Explored function arguments (*args, **kwargs) concepts and basic syntax. |
