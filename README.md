@@ -29,3 +29,4 @@ Welcome to my Python learning repository! This project tracks my progress, lesso
 | Day 10 | 2024-01-24 | Lesson: Function Arguments (*args, **kwargs) | Explored function arguments (*args, **kwargs) concepts and basic syntax. |
 | Day 11 | 2024-01-25 | Lesson: Lambda Functions, Map & Filter | Explored lambda functions, map & filter concepts and basic syntax. |
 | Day 12 | 2024-01-25 | Lesson: List Comprehensions | Explored list comprehensions concepts and basic syntax. |
+| Day 13 | 2024-01-25 | Lesson: Dictionary & Set Comprehensions | Explored dictionary & set comprehensions concepts and basic syntax. |
