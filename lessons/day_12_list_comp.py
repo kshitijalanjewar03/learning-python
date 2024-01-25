@@ -1,0 +1,5 @@
+# List Comprehensions
+squares = [x**2 for x in range(8)]
+print("Squares:", squares)
+evens = [x for x in squares if x % 2 == 0]
+print("Evens:", evens)
