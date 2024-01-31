@@ -1,8 +1,10 @@
-# Stage 1: Basic generator
+# Stage 2: Secure password generator with special chars
 import random
 import string
-def gen_pass(length=8):
-    chars = string.ascii_letters + string.digits
-    return "".join(random.choice(chars) for _ in range(length))
+def gen_pass(length=12, symbols=True):
+    pool = string.ascii_letters + string.digits
+    if symbols:
+        pool += string.punctuation
+    return "".join(random.choice(pool) for _ in range(length))
 if __name__ == "__main__":
-    print(gen_pass())
+    print("Secure password:", gen_pass(16))
