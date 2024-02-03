@@ -32,3 +32,4 @@ Welcome to my Python learning repository! This project tracks my progress, lesso
 | Day 13 | 2024-01-25 | Lesson: Dictionary & Set Comprehensions | Explored dictionary & set comprehensions concepts and basic syntax. |
 | Day 14 | 2024-01-31 | Lesson: File I/O (Read & Write) | Explored file i/o (read & write) concepts and basic syntax. |
 | Day 15 | 2024-02-02 | Lesson: Exception Handling (try-except-finally) | Explored exception handling (try-except-finally) concepts and basic syntax. |
+| Day 16 | 2024-02-03 | Lesson: Raising & Custom Exceptions | Explored raising & custom exceptions concepts and basic syntax. |
