@@ -1,11 +1,12 @@
-# Stage 1: Basic Todo list
+# Stage 2: Task status and removal
 tasks = []
 def add_task(task):
-    tasks.append(task)
-    print(f"Added task: {task}")
-def list_tasks():
-    print("Your tasks:", tasks)
+    tasks.append({"title": task, "completed": False})
+def complete_task(index):
+    if 0 <= index < len(tasks):
+        tasks[index]["completed"] = True
 
 if __name__ == "__main__":
-    add_task("Learn python")
-    list_tasks()
+    add_task("Write code")
+    complete_task(0)
+    print(tasks)
