@@ -34,3 +34,4 @@ Welcome to my Python learning repository! This project tracks my progress, lesso
 | Day 15 | 2024-02-02 | Lesson: Exception Handling (try-except-finally) | Explored exception handling (try-except-finally) concepts and basic syntax. |
 | Day 16 | 2024-02-03 | Lesson: Raising & Custom Exceptions | Explored raising & custom exceptions concepts and basic syntax. |
 | Day 17 | 2024-02-05 | Lesson: Importing & Standard Library | Explored importing & standard library concepts and basic syntax. |
+| Day 18 | 2024-02-05 | Lesson: Dates & Times in Python | Explored dates & times in python concepts and basic syntax. |
