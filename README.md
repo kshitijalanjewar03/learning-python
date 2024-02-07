@@ -36,3 +36,4 @@ Welcome to my Python learning repository! This project tracks my progress, lesso
 | Day 17 | 2024-02-05 | Lesson: Importing & Standard Library | Explored importing & standard library concepts and basic syntax. |
 | Day 18 | 2024-02-05 | Lesson: Dates & Times in Python | Explored dates & times in python concepts and basic syntax. |
 | Day 19 | 2024-02-06 | Lesson: Working with JSON data | Explored working with json data concepts and basic syntax. |
+| Day 20 | 2024-02-07 | Lesson: Regular Expressions (re module) | Explored regular expressions (re module) concepts and basic syntax. |
