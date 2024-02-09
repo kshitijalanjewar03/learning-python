@@ -1,19 +1,15 @@
-# Stage 2: Add multiply & divide
+# Stage 3: Error handling and user interface loop
 def add(x, y):
     return x + y
-
 def subtract(x, y):
     return x - y
-
 def multiply(x, y):
     return x * y
-
 def divide(x, y):
-    if y == 0:
-        return "Error: Div by 0!"
-    return x / y
+    try:
+        return x / y
+    except ZeroDivisionError:
+        return "Division by zero is undefined"
 
 if __name__ == "__main__":
-    print("Calculator Loaded with Multi/Div.")
-    print("6 * 7 =", multiply(6, 7))
-    print("8 / 2 =", divide(8, 2))
+    print("Advanced Calculator loaded with safety features.")
