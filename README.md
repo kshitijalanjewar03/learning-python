@@ -39,3 +39,4 @@ Welcome to my Python learning repository! This project tracks my progress, lesso
 | Day 20 | 2024-02-07 | Lesson: Regular Expressions (re module) | Explored regular expressions (re module) concepts and basic syntax. |
 
 <!-- Last updated on 2024-02-10 -->
+| Day 21 | 2024-02-13 | Lesson: OOP: Classes & Objects | Explored oop: classes & objects concepts and basic syntax. |
