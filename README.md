@@ -42,3 +42,4 @@ Welcome to my Python learning repository! This project tracks my progress, lesso
 | Day 21 | 2024-02-13 | Lesson: OOP: Classes & Objects | Explored oop: classes & objects concepts and basic syntax. |
 | Day 22 | 2024-02-15 | Lesson: OOP: Inheritance & Method Overriding | Explored oop: inheritance & method overriding concepts and basic syntax. |
 | Day 23 | 2024-02-16 | Lesson: OOP: Encapsulation & Private Members | Explored oop: encapsulation & private members concepts and basic syntax. |
+| Day 24 | 2024-02-19 | Lesson: OOP: Properties (@property decorator) | Explored oop: properties (@property decorator) concepts and basic syntax. |
