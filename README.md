@@ -45,3 +45,5 @@ Welcome to my Python learning repository! This project tracks my progress, lesso
 | Day 24 | 2024-02-19 | Lesson: OOP: Properties (@property decorator) | Explored oop: properties (@property decorator) concepts and basic syntax. |
 | Day 25 | 2024-02-20 | Lesson: Iterators & Custom Iterators | Explored iterators & custom iterators concepts and basic syntax. |
 | Day 26 | 2024-02-21 | Lesson: Generators & Yield Keyword | Explored generators & yield keyword concepts and basic syntax. |
+
+<!-- Last updated on 2024-02-21 -->
