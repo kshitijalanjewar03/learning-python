@@ -47,3 +47,4 @@ Welcome to my Python learning repository! This project tracks my progress, lesso
 | Day 26 | 2024-02-21 | Lesson: Generators & Yield Keyword | Explored generators & yield keyword concepts and basic syntax. |
 
 <!-- Last updated on 2024-02-21 -->
+| Day 27 | 2024-02-22 | Lesson: Decorators & Wrapper Functions | Explored decorators & wrapper functions concepts and basic syntax. |
