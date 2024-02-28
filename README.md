@@ -49,3 +49,4 @@ Welcome to my Python learning repository! This project tracks my progress, lesso
 <!-- Last updated on 2024-02-21 -->
 | Day 27 | 2024-02-22 | Lesson: Decorators & Wrapper Functions | Explored decorators & wrapper functions concepts and basic syntax. |
 | Day 28 | 2024-02-23 | Lesson: Context Managers (with statement) | Explored context managers (with statement) concepts and basic syntax. |
+| Day 29 | 2024-02-28 | Lesson: Collections Module (Counter, defaultdict) | Explored collections module (counter, defaultdict) concepts and basic syntax. |
