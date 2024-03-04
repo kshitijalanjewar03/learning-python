@@ -51,3 +51,4 @@ Welcome to my Python learning repository! This project tracks my progress, lesso
 | Day 28 | 2024-02-23 | Lesson: Context Managers (with statement) | Explored context managers (with statement) concepts and basic syntax. |
 | Day 29 | 2024-02-28 | Lesson: Collections Module (Counter, defaultdict) | Explored collections module (counter, defaultdict) concepts and basic syntax. |
 | Day 30 | 2024-02-29 | Lesson: Itertools Module (combinations, permutations) | Explored itertools module (combinations, permutations) concepts and basic syntax. |
+| Day 31 | 2024-03-04 | Lesson: OS & Sys Modules (Pathways & Arguments) | Explored os & sys modules (pathways & arguments) concepts and basic syntax. |
