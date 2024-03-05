@@ -53,3 +53,4 @@ Welcome to my Python learning repository! This project tracks my progress, lesso
 | Day 30 | 2024-02-29 | Lesson: Itertools Module (combinations, permutations) | Explored itertools module (combinations, permutations) concepts and basic syntax. |
 | Day 31 | 2024-03-04 | Lesson: OS & Sys Modules (Pathways & Arguments) | Explored os & sys modules (pathways & arguments) concepts and basic syntax. |
 | Day 32 | 2024-03-04 | Lesson: Logging (Debug, Info, Warnings) | Explored logging (debug, info, warnings) concepts and basic syntax. |
+| Day 33 | 2024-03-05 | Lesson: Command Line Argument Parsing (argparse) | Explored command line argument parsing (argparse) concepts and basic syntax. |
