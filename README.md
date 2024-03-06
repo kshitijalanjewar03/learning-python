@@ -56,3 +56,5 @@ Welcome to my Python learning repository! This project tracks my progress, lesso
 | Day 33 | 2024-03-05 | Lesson: Command Line Argument Parsing (argparse) | Explored command line argument parsing (argparse) concepts and basic syntax. |
 | Day 34 | 2024-03-06 | Lesson: Reading & Writing CSV Files | Explored reading & writing csv files concepts and basic syntax. |
 | Day 35 | 2024-03-06 | Lesson: SQLite Databases in Python | Explored sqlite databases in python concepts and basic syntax. |
+
+<!-- Last updated on 2024-03-06 -->
