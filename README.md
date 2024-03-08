@@ -58,3 +58,4 @@ Welcome to my Python learning repository! This project tracks my progress, lesso
 | Day 35 | 2024-03-06 | Lesson: SQLite Databases in Python | Explored sqlite databases in python concepts and basic syntax. |
 
 <!-- Last updated on 2024-03-06 -->
+| Day 36 | 2024-03-08 | Lesson: Unit Testing (unittest module) | Explored unit testing (unittest module) concepts and basic syntax. |
