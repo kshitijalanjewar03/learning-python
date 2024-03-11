@@ -59,3 +59,4 @@ Welcome to my Python learning repository! This project tracks my progress, lesso
 
 <!-- Last updated on 2024-03-06 -->
 | Day 36 | 2024-03-08 | Lesson: Unit Testing (unittest module) | Explored unit testing (unittest module) concepts and basic syntax. |
+| Day 37 | 2024-03-11 | Lesson: Package Management (pip & requirements) | Explored package management (pip & requirements) concepts and basic syntax. |
