@@ -62,3 +62,4 @@ Welcome to my Python learning repository! This project tracks my progress, lesso
 | Day 37 | 2024-03-11 | Lesson: Package Management (pip & requirements) | Explored package management (pip & requirements) concepts and basic syntax. |
 
 <!-- Last updated on 2024-03-13 -->
+| Day 38 | 2024-03-14 | Lesson: HTTP Requests (requests library) | Explored http requests (requests library) concepts and basic syntax. |
