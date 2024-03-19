@@ -1,0 +1,9 @@
+# Exercise for Lesson: Unit Testing (unittest module)
+# Try implementing custom test cases and solve the coding challenges below.
+
+def run_exercises():
+    print('Running exercises for Unit Testing (unittest module)')
+    # TODO: Add your solution here
+
+if __name__ == '__main__':
+    run_exercises()
