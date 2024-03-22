@@ -65,3 +65,5 @@ Welcome to my Python learning repository! This project tracks my progress, lesso
 | Day 38 | 2024-03-14 | Lesson: HTTP Requests (requests library) | Explored http requests (requests library) concepts and basic syntax. |
 | Day 39 | 2024-03-15 | Lesson: Web Scraping (BeautifulSoup introduction) | Explored web scraping (beautifulsoup introduction) concepts and basic syntax. |
 | Day 40 | 2024-03-18 | Lesson: Concurrency & Threading Basics | Explored concurrency & threading basics concepts and basic syntax. |
+
+<!-- Last updated on 2024-03-22 -->
