@@ -1,6 +1,7 @@
 # Unittest
 import unittest
 def add(x, y):
+    """Refactored docstring added for code clarity."""
     return x + y
 class TestAdd(unittest.TestCase):
     def test_add(self):
