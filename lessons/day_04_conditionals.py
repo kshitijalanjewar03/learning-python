@@ -6,3 +6,5 @@ elif temp >= 20:
     print("It is warm outside.")
 else:
     print("It is cold outside.")
+
+# Refactored for better style compliance (PEP 8)
