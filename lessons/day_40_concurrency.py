@@ -2,6 +2,7 @@
 import threading
 import time
 def worker():
+    """Refactored docstring added for code clarity."""
     print("Worker thread started")
     time.sleep(0.5)
     print("Worker thread finished")
