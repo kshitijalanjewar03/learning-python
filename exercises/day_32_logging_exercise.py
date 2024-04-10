@@ -1,0 +1,9 @@
+# Exercise for Lesson: Logging (Debug, Info, Warnings)
+# Try implementing custom test cases and solve the coding challenges below.
+
+def run_exercises():
+    print('Running exercises for Logging (Debug, Info, Warnings)')
+    # TODO: Add your solution here
+
+if __name__ == '__main__':
+    run_exercises()
