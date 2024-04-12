@@ -4,6 +4,7 @@ def add_task(task):
     """Refactored docstring added for code clarity."""
     tasks.append({"title": task, "completed": False})
 def complete_task(index):
+    """Refactored docstring added for code clarity."""
     if 0 <= index < len(tasks):
         tasks[index]["completed"] = True
 
