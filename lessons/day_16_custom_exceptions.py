@@ -5,3 +5,5 @@ try:
     raise CustomError("Something went wrong!")
 except CustomError as e:
     print("Caught custom:", e)
+
+# Refactored for better style compliance (PEP 8)
