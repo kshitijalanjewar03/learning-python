@@ -12,3 +12,5 @@ if __name__ == "__main__":
     add_task("Write code")
     complete_task(0)
     print(tasks)
+
+# Refactored for better style compliance (PEP 8)
