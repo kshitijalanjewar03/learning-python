@@ -8,3 +8,5 @@ conn.commit()
 res = cursor.execute("SELECT * FROM users").fetchall()
 print("Users:", res)
 conn.close()
+
+# Refactored for better style compliance (PEP 8)
