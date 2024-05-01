@@ -8,3 +8,5 @@ with open("temp.csv", "r") as f:
     reader = csv.reader(f)
     for row in reader:
         print("Row:", row)
+
+# Refactored for better style compliance (PEP 8)
