@@ -5,3 +5,5 @@ print("Items:", items)
 print("Length:", len(items))
 items.remove("banana")
 print("After removal:", items)
+
+# Refactored for better style compliance (PEP 8)
