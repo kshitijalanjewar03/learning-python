@@ -9,3 +9,5 @@ def worker():
 t = threading.Thread(target=worker)
 t.start()
 t.join()
+
+# Refactored for better style compliance (PEP 8)
