@@ -7,3 +7,5 @@ except CustomError as e:
     print("Caught custom:", e)
 
 # Refactored for better style compliance (PEP 8)
+
+# Refactored for better style compliance (PEP 8)
