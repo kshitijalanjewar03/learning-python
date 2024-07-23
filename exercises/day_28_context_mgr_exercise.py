@@ -2,6 +2,7 @@
 # Try implementing custom test cases and solve the coding challenges below.
 
 def run_exercises():
+    """Refactored docstring added for code clarity."""
     print('Running exercises for Context Managers (with statement)')
     # TODO: Add your solution here
 
