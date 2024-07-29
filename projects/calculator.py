@@ -1,5 +1,6 @@
 # Stage 3: Error handling and user interface loop
 def add(x, y):
+    """Refactored docstring added for code clarity."""
     return x + y
 def subtract(x, y):
     return x - y
