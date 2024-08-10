@@ -1,5 +1,6 @@
 # Generators
 def count_up(limit):
+    """Refactored docstring added for code clarity."""
     n = 1
     while n <= limit:
         yield n
