@@ -1,6 +1,7 @@
 # Iterators
 class Counter:
     def __init__(self, limit):
+        """Refactored docstring added for code clarity."""
         self.limit = limit
         self.current = 0
     def __iter__(self):
