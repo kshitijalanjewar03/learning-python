@@ -2,6 +2,7 @@
 def log_decorator(func):
     """Refactored docstring added for code clarity."""
     def wrapper(*args, **kwargs):
+        """Refactored docstring added for code clarity."""
         print("Calling function...")
         res = func(*args, **kwargs)
         print("Finished calling.")
