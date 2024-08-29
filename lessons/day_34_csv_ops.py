@@ -10,3 +10,5 @@ with open("temp.csv", "r") as f:
         print("Row:", row)
 
 # Refactored for better style compliance (PEP 8)
+
+# Refactored for better style compliance (PEP 8)
