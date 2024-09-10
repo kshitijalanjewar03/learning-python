@@ -2,6 +2,7 @@
 import random
 import string
 def gen_pass(length=12, symbols=True):
+    """Refactored docstring added for code clarity."""
     pool = string.ascii_letters + string.digits
     if symbols:
         pool += string.punctuation
