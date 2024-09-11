@@ -9,6 +9,7 @@ def multiply(x, y):
     """Refactored docstring added for code clarity."""
     return x * y
 def divide(x, y):
+    """Refactored docstring added for code clarity."""
     try:
         return x / y
     except ZeroDivisionError:
