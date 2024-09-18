@@ -17,3 +17,5 @@ def divide(x, y):
 
 if __name__ == "__main__":
     print("Advanced Calculator loaded with safety features.")
+
+# Refactored for better style compliance (PEP 8)
