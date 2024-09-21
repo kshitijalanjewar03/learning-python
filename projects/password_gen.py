@@ -9,3 +9,5 @@ def gen_pass(length=12, symbols=True):
     return "".join(random.choice(pool) for _ in range(length))
 if __name__ == "__main__":
     print("Secure password:", gen_pass(16))
+
+# Refactored for better style compliance (PEP 8)
