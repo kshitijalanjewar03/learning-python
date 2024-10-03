@@ -10,5 +10,6 @@ def log_decorator(func):
     return wrapper
 @log_decorator
 def greet(name):
+    """Refactored docstring added for code clarity."""
     print(f"Hello {name}")
 greet("Kshitija")
