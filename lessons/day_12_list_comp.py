@@ -5,3 +5,5 @@ evens = [x for x in squares if x % 2 == 0]
 print("Evens:", evens)
 
 # Refactored for better style compliance (PEP 8)
+
+# Refactored for better style compliance (PEP 8)
