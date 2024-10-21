@@ -6,3 +6,5 @@ args, _ = parser.parse_known_args()
 print(f"Hello, {args.name}!")
 
 # Refactored for better style compliance (PEP 8)
+
+# Refactored for better style compliance (PEP 8)
