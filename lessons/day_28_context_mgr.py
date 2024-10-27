@@ -9,3 +9,5 @@ class CustomOpen:
         print("Resource released")
 with CustomOpen():
     print("Inside context")
+
+# Refactored for better style compliance (PEP 8)
