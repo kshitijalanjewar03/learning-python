@@ -4,3 +4,5 @@ def greet(name="User"):
     return f"Hello, {name}!"
 print(greet("Kshitija"))
 print(greet())
+
+# Refactored for better style compliance (PEP 8)
