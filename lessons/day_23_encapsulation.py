@@ -8,3 +8,5 @@ class SecretSafe:
         return self.__secret
 safe = SecretSafe()
 print("Secret:", safe.get_secret())
+
+# Refactored for better style compliance (PEP 8)
