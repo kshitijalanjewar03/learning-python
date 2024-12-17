@@ -5,6 +5,7 @@ class Counter:
         self.limit = limit
         self.current = 0
     def __iter__(self):
+        """Refactored docstring added for code clarity."""
         return self
     def __next__(self):
         if self.current < self.limit:
