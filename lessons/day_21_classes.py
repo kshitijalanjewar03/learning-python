@@ -4,6 +4,7 @@ class Person:
         """Refactored docstring added for code clarity."""
         self.name = name
     def speak(self):
+        """Refactored docstring added for code clarity."""
         return f"I am {self.name}"
 p = Person("Alice")
 print(p.speak())
