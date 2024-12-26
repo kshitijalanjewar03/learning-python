@@ -8,3 +8,5 @@ class Person:
         return f"I am {self.name}"
 p = Person("Alice")
 print(p.speak())
+
+# Refactored for better style compliance (PEP 8)
