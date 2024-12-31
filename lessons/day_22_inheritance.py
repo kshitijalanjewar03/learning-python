@@ -1,6 +1,7 @@
 # Inheritance
 class Animal:
     def make_sound(self):
+        """Refactored docstring added for code clarity."""
         return "Generic Sound"
 class Dog(Animal):
     def make_sound(self):
