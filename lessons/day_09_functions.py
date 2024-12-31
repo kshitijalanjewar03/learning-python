@@ -6,3 +6,5 @@ print(greet("Kshitija"))
 print(greet())
 
 # Refactored for better style compliance (PEP 8)
+
+# Refactored for better style compliance (PEP 8)
