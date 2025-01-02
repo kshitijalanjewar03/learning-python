@@ -166,3 +166,4 @@ Welcome to my Python learning repository! This project tracks my progress, lesso
 
 <!-- Last updated on 2024-12-27 -->
 | Day 41 | 2025-01-01 | Lesson: Advanced Decorators (Class & Arguments) | Studied advanced concepts on advanced decorators (class & arguments). |
+| - | 2025-01-02 | Project: Asynchronous Web Crawler | Initialized advanced project setup. |
