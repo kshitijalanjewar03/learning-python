@@ -168,3 +168,4 @@ Welcome to my Python learning repository! This project tracks my progress, lesso
 | Day 41 | 2025-01-01 | Lesson: Advanced Decorators (Class & Arguments) | Studied advanced concepts on advanced decorators (class & arguments). |
 | - | 2025-01-02 | Project: Asynchronous Web Crawler | Initialized advanced project setup. |
 | Day 42 | 2025-01-06 | Lesson: Coroutines & Sending Values | Studied advanced concepts on coroutines & sending values. |
+| Day 43 | 2025-01-07 | Lesson: Contextlib & @contextmanager | Studied advanced concepts on contextlib & @contextmanager. |
