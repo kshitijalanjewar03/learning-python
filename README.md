@@ -169,3 +169,4 @@ Welcome to my Python learning repository! This project tracks my progress, lesso
 | - | 2025-01-02 | Project: Asynchronous Web Crawler | Initialized advanced project setup. |
 | Day 42 | 2025-01-06 | Lesson: Coroutines & Sending Values | Studied advanced concepts on coroutines & sending values. |
 | Day 43 | 2025-01-07 | Lesson: Contextlib & @contextmanager | Studied advanced concepts on contextlib & @contextmanager. |
+| - | 2025-01-09 | Project: Simple REST API Server | Initialized advanced project setup. |
