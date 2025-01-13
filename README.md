@@ -171,3 +171,4 @@ Welcome to my Python learning repository! This project tracks my progress, lesso
 | Day 43 | 2025-01-07 | Lesson: Contextlib & @contextmanager | Studied advanced concepts on contextlib & @contextmanager. |
 | - | 2025-01-09 | Project: Simple REST API Server | Initialized advanced project setup. |
 | - | 2025-01-10 | Project: Database Connection & ORM Wrapper | Initialized advanced project setup. |
+| Day 44 | 2025-01-13 | Lesson: Metaclasses & Custom Class Creation | Studied advanced concepts on metaclasses & custom class creation. |
