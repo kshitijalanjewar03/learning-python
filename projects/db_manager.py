@@ -1,11 +1,11 @@
-# Stage 1: SQLite Connection Context Manager
+# Stage 2: Simple Query mapping to dictionary entities
 import sqlite3
-class DBConnection:
+class DBManager:
     def __init__(self, db_name):
         self.db_name = db_name
-    def __enter__(self):
-        self.conn = sqlite3.connect(self.db_name)
-        return self.conn.cursor()
-    def __exit__(self, exc_type, exc_val, exc_tb):
-        self.conn.commit()
-        self.conn.close()
+    def execute_query(self, query):
+        with sqlite3.connect(self.db_name) as conn:
+            conn.row_factory = sqlite3.Row
+            cursor = conn.cursor()
+            cursor.execute(query)
+            return [dict(row) for row in cursor.fetchall()]
