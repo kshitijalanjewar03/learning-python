@@ -1,8 +1,15 @@
-# Stage 1: Async fetching skeleton
+# Stage 2: Crawling queue and crawl task coordination
 import asyncio
-async def fetch_url(url):
-    print(f"Fetching: {url}")
-    await asyncio.sleep(0.5)
-    return f"Content of {url}"
+class AsyncCrawler:
+    def __init__(self, urls):
+        self.queue = asyncio.Queue()
+        for url in urls:
+            self.queue.put_nowait(url)
+    async def crawl(self):
+        while not self.queue.empty():
+            url = await self.queue.get()
+            print(f"Crawled: {url}")
+            self.queue.task_done()
 if __name__ == "__main__":
-    asyncio.run(fetch_url("https://python.org"))
+    crawler = AsyncCrawler(["https://python.org", "https://github.com"])
+    asyncio.run(crawler.crawl())
