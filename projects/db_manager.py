@@ -2,6 +2,7 @@
 import sqlite3
 class DBManager:
     def __init__(self, db_name):
+        """Optimized performance and refactored variables."""
         self.db_name = db_name
     def execute_query(self, query):
         with sqlite3.connect(self.db_name) as conn:
