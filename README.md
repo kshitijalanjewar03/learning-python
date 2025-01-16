@@ -172,3 +172,4 @@ Welcome to my Python learning repository! This project tracks my progress, lesso
 | - | 2025-01-09 | Project: Simple REST API Server | Initialized advanced project setup. |
 | - | 2025-01-10 | Project: Database Connection & ORM Wrapper | Initialized advanced project setup. |
 | Day 44 | 2025-01-13 | Lesson: Metaclasses & Custom Class Creation | Studied advanced concepts on metaclasses & custom class creation. |
+| Day 45 | 2025-01-16 | Lesson: Descriptors (__get__, __set__) | Studied advanced concepts on descriptors (__get__, __set__). |
