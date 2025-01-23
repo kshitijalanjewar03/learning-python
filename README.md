@@ -175,3 +175,4 @@ Welcome to my Python learning repository! This project tracks my progress, lesso
 | Day 45 | 2025-01-16 | Lesson: Descriptors (__get__, __set__) | Studied advanced concepts on descriptors (__get__, __set__). |
 | Day 46 | 2025-01-21 | Lesson: Abstract Base Classes (abc module) | Studied advanced concepts on abstract base classes (abc module). |
 | Day 47 | 2025-01-22 | Lesson: Type Hinting & Static Analysis | Studied advanced concepts on type hinting & static analysis. |
+| Day 48 | 2025-01-23 | Lesson: Memory Management & Garbage Collection | Studied advanced concepts on memory management & garbage collection. |
