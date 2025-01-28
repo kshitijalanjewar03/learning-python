@@ -178,3 +178,4 @@ Welcome to my Python learning repository! This project tracks my progress, lesso
 | Day 48 | 2025-01-23 | Lesson: Memory Management & Garbage Collection | Studied advanced concepts on memory management & garbage collection. |
 | Day 49 | 2025-01-23 | Lesson: Profiling & Code Timing (cProfile) | Studied advanced concepts on profiling & code timing (cprofile). |
 | Day 50 | 2025-01-25 | Lesson: Weak References (weakref module) | Studied advanced concepts on weak references (weakref module). |
+| Day 51 | 2025-01-28 | Lesson: Socket Programming (TCP client/server) | Studied advanced concepts on socket programming (tcp client/server). |
