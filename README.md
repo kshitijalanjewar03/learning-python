@@ -182,3 +182,4 @@ Welcome to my Python learning repository! This project tracks my progress, lesso
 
 <!-- Log updated for 2025 on 2025-01-30 -->
 | Day 52 | 2025-01-31 | Lesson: AsyncIO Basics (async/await) | Studied advanced concepts on asyncio basics (async/await). |
+| Day 53 | 2025-02-02 | Lesson: AsyncIO Tasks & Gather | Studied advanced concepts on asyncio tasks & gather. |
