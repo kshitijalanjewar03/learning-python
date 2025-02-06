@@ -185,3 +185,4 @@ Welcome to my Python learning repository! This project tracks my progress, lesso
 | Day 53 | 2025-02-02 | Lesson: AsyncIO Tasks & Gather | Studied advanced concepts on asyncio tasks & gather. |
 | Day 54 | 2025-02-03 | Lesson: ThreadPool & ProcessPool Executors | Studied advanced concepts on threadpool & processpool executors. |
 | Day 55 | 2025-02-05 | Lesson: Packaging and Distribution Info | Studied advanced concepts on packaging and distribution info. |
+| Day 56 | 2025-02-06 | Lesson: Heapq & Bisect Algorithms | Studied advanced concepts on heapq & bisect algorithms. |
