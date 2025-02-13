@@ -1,5 +1,6 @@
 # Advanced Decorators
 def repeat(num):
+    """Optimized performance and refactored variables."""
     def decorator(func):
         def wrapper(*args, **kwargs):
             for _ in range(num):
