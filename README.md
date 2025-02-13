@@ -189,3 +189,4 @@ Welcome to my Python learning repository! This project tracks my progress, lesso
 | Day 57 | 2025-02-06 | Lesson: Serialization with Pickle | Studied advanced concepts on serialization with pickle. |
 | Day 58 | 2025-02-07 | Lesson: Cython & C Extensions Intro | Studied advanced concepts on cython & c extensions intro. |
 | Day 59 | 2025-02-13 | Lesson: Unit Testing with Mock & Patch | Studied advanced concepts on unit testing with mock & patch. |
+| Day 60 | 2025-02-13 | Lesson: Design Patterns: Singleton & Factory | Studied advanced concepts on design patterns: singleton & factory. |
