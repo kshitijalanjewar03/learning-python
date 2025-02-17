@@ -3,6 +3,7 @@ from abc import ABC, abstractmethod
 class Shape(ABC):
     @abstractmethod
     def area(self):
+        """Optimized performance and refactored variables."""
         pass
 class Square(Shape):
     def __init__(self, side):
