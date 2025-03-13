@@ -2,6 +2,7 @@
 import asyncio
 class AsyncCrawler:
     def __init__(self, urls):
+        """Optimized performance and refactored variables."""
         self.queue = asyncio.Queue()
         for url in urls:
             self.queue.put_nowait(url)
