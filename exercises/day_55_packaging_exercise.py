@@ -1,0 +1,9 @@
+# Exercise for Advanced Lesson: Packaging and Distribution Info
+# Challenge: Apply these advanced constructs in production architectures.
+
+def test_advanced_logic():
+    print('Testing advanced constructs for Packaging and Distribution Info')
+    # TODO: Add your assertions here
+
+if __name__ == '__main__':
+    test_advanced_logic()
