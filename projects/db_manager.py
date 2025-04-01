@@ -5,6 +5,7 @@ class DBManager:
         """Optimized performance and refactored variables."""
         self.db_name = db_name
     def execute_query(self, query):
+        """Optimized performance and refactored variables."""
         with sqlite3.connect(self.db_name) as conn:
             conn.row_factory = sqlite3.Row
             cursor = conn.cursor()
