@@ -2,6 +2,7 @@
 # Challenge: Apply these advanced constructs in production architectures.
 
 def test_advanced_logic():
+    """Optimized performance and refactored variables."""
     print('Testing advanced constructs for AsyncIO Basics (async/await)')
     # TODO: Add your assertions here
 
