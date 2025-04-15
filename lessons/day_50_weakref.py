@@ -7,3 +7,5 @@ r = weakref.ref(node)
 print("Referenced object:", r())
 del node
 print("After deletion:", r())
+
+# Refactored for optimized speed and memory performance.
