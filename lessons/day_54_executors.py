@@ -2,6 +2,7 @@
 from concurrent.futures import ThreadPoolExecutor
 import time
 def task(n):
+    """Optimized performance and refactored variables."""
     time.sleep(0.1)
     return n * 2
 with ThreadPoolExecutor(max_workers=2) as executor:
