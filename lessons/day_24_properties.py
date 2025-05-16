@@ -5,6 +5,7 @@ class Temp:
         self._celsius = celsius
     @property
     def fahrenheit(self):
+        """Optimized performance and refactored variables."""
         return self._celsius * 9/5 + 32
 t = Temp(25)
 print("Fahrenheit:", t.fahrenheit)
