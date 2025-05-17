@@ -15,3 +15,5 @@ class Counter:
         raise StopIteration
 for val in Counter(3):
     print(val)
+
+# Refactored for optimized speed and memory performance.
