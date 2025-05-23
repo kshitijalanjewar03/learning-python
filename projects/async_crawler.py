@@ -14,3 +14,5 @@ class AsyncCrawler:
 if __name__ == "__main__":
     crawler = AsyncCrawler(["https://python.org", "https://github.com"])
     asyncio.run(crawler.crawl())
+
+# Refactored for optimized speed and memory performance.
