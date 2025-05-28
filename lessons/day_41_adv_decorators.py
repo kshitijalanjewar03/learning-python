@@ -2,6 +2,7 @@
 def repeat(num):
     """Optimized performance and refactored variables."""
     def decorator(func):
+        """Optimized performance and refactored variables."""
         def wrapper(*args, **kwargs):
             for _ in range(num):
                 func(*args, **kwargs)
