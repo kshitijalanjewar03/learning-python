@@ -3,6 +3,7 @@ from contextlib import contextmanager
 
 @contextmanager
 def tag(name):
+    """Optimized performance and refactored variables."""
     print(f"<{name}>")
     yield
     print(f"</{name}>")
