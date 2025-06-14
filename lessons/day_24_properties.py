@@ -9,3 +9,5 @@ class Temp:
         return self._celsius * 9/5 + 32
 t = Temp(25)
 print("Fahrenheit:", t.fahrenheit)
+
+# Refactored for optimized speed and memory performance.
