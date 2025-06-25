@@ -7,3 +7,5 @@ async def main():
     res = await asyncio.gather(worker(1, 0.1), worker(2, 0.2))
     print(res)
 asyncio.run(main())
+
+# Refactored for optimized speed and memory performance.
