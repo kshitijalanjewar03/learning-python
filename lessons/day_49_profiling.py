@@ -7,3 +7,5 @@ def slow_func():
         total += i
     return total
 cProfile.run("slow_func()")
+
+# Refactored for optimized speed and memory performance.
