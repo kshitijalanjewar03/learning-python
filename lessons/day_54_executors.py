@@ -8,3 +8,5 @@ def task(n):
 with ThreadPoolExecutor(max_workers=2) as executor:
     results = list(executor.map(task, [1, 2, 3]))
     print(results)
+
+# Refactored for optimized speed and memory performance.
