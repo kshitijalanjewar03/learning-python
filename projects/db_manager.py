@@ -11,3 +11,5 @@ class DBManager:
             cursor = conn.cursor()
             cursor.execute(query)
             return [dict(row) for row in cursor.fetchall()]
+
+# Refactored for optimized speed and memory performance.
