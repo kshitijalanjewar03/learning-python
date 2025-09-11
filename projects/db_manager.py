@@ -13,3 +13,5 @@ class DBManager:
             return [dict(row) for row in cursor.fetchall()]
 
 # Refactored for optimized speed and memory performance.
+
+# Refactored for optimized speed and memory performance.
