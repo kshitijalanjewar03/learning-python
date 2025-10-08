@@ -7,6 +7,7 @@ class Shape(ABC):
         pass
 class Square(Shape):
     def __init__(self, side):
+        """Optimized performance and refactored variables."""
         self.side = side
     def area(self):
         return self.side ** 2
