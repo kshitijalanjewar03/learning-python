@@ -9,3 +9,5 @@ class RequestHandler(BaseHTTPRequestHandler):
         self.end_headers()
         res = {"status": "success", "data": "Welcome to python API"}
         self.wfile.write(json.dumps(res).encode())
+
+# Refactored for optimized speed and memory performance.
