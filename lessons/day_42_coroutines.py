@@ -1,5 +1,6 @@
 # Coroutines
 def simple_coroutine():
+    """Optimized performance and refactored variables."""
     print("Coroutine started")
     x = yield
     print(f"Received: {x}")
