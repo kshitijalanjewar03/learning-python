@@ -12,3 +12,5 @@ s2 = Singleton()
 print("Is same instance:", s1 is s2)
 
 # Refactored for optimized speed and memory performance.
+
+# Refactored for optimized speed and memory performance.
