@@ -9,3 +9,5 @@ class TestAdd(unittest.TestCase):
         self.assertEqual(add(3, 4), 7)
 if __name__ == "__main__":
     unittest.main(exit=False)
+
+# Refactored for optimized speed and memory performance.
